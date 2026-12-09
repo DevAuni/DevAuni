@@ -1,21 +1,14 @@
-# Hi, I'm Anik Ahmed 👋
+## Hi, I'm Anik
 
-Software engineer from **Dhaka, Bangladesh**. I build mobile and web apps with **React, React Native (Expo) and TypeScript**, and I like turning messy real-world data into clean, fast interfaces.
+I'm a software engineer from Dhaka, Bangladesh. These days I mostly work with React and React Native, and I write almost everything in TypeScript.
 
-### 🚀 What I'm working on
-- **[Skippr](https://github.com/Dev-Anik/Fantasy-App)**: a Fantasy Premier League companion app for iOS and Android, with live mini-league tables, transfer and fixture planning, and gameweek notifications.
+Most of my time right now goes into [Skippr](https://github.com/Dev-Anik/Fantasy-App), a Fantasy Premier League app for Android and iOS. It shows your squad, live mini-league tables, upcoming fixtures and helps you plan transfers before the deadline.
 
-### 🛠️ Tech I use
-**Languages:** TypeScript, JavaScript, HTML, CSS, C#
-**Frontend:** React, React Native, Expo Router, Tailwind CSS, Bootstrap
-**Backend & services:** Node.js, Express, Appwrite, ASP.NET MVC
-**Tools:** Git, Vite, EAS Build
+A few other things I've built:
 
-### 📌 Selected projects
-| Project | What it is | Stack |
-|---|---|---|
-| [Skippr](https://github.com/Dev-Anik/Fantasy-App) | Fantasy Premier League companion app | React Native · Expo · TypeScript |
-| [Movie Mania](https://github.com/Dev-Anik/movie-mania) | Movie discovery app with trending searches and favourites | React · Appwrite · TMDB API · Tailwind |
-| [Camera OCR Scanner](https://github.com/Dev-Anik/OCR) | Reads numbers from the phone camera in the browser | JavaScript · Tesseract.js |
-| [COPL](https://github.com/Dev-Anik/coppl) | Website for a community football tournament | HTML · CSS · JavaScript |
-| [Medicare](https://github.com/Dev-Anik/medicare) | Responsive landing page for a healthcare service | HTML · Bootstrap 5 |
+- [Movie Mania](https://github.com/Dev-Anik/movie-mania): search movies from TMDB, see what others are searching for, and save favourites. React and Appwrite.
+- [OCR Scanner](https://github.com/Dev-Anik/OCR): reads numbers from the camera right in the browser using Tesseract.js. You can [try it here](https://dev-anik.github.io/OCR/).
+- [COPL](https://github.com/Dev-Anik/coppl): website for the Club of Optimists Premier League, a community football tournament.
+- [Medicare](https://github.com/Dev-Anik/medicare): a landing page for a healthcare service, built with Bootstrap.
+
+Tools I use most: TypeScript, React, React Native with Expo, Tailwind CSS and Node.js. I've also worked with C# and ASP.NET MVC.
