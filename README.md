@@ -1,4 +1,4 @@
-## Hi, I'm Anik
+## Hi, I'm Auni
 
 I'm a software engineer from Dhaka, Bangladesh. These days I mostly work with React and React Native, and I write almost everything in TypeScript.
 
